@@ -1,11 +1,11 @@
 {
-  "title": "Bell Canada says 'agentic' hacker stole enterprise customer data",
-  "date": "2026-11-20",
-  "url": "https://www.tonymuzo.dev/blog/2026-11-20-bell-canada-says-agentic-hacker-stole-enterprise-customer-data/",
+  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+  "date": "2026-11-26",
+  "url": "https://www.tonymuzo.dev/blog/2026-11-26-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/bell-canada-says-agentic-hacker-stole-enterprise-customer-data/"
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
   ],
-  "image_sha256": "5709ca8a92627a48bdd6b17b77e1c2bf93645b04cc150c981aaf5317f991ecd0",
-  "blog_commit": "494fc63ce95e4763a728eff88f3087b2b97bee35",
-  "verified_at": "2026-11-20T19:00:20.117972+00:00"
+  "image_sha256": "1c40c87bb15c229775088bfec092bcda7b7ade0ffd4c696bfca27c69323c5fdb",
+  "blog_commit": "838f6f062771095cc76e2304d3cb7a9c6ea745d9",
+  "verified_at": "2026-11-26T20:02:16.885142+00:00"
 }
