@@ -1,11 +1,11 @@
 {
-  "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-  "date": "2026-11-26",
-  "url": "https://www.tonymuzo.dev/blog/2026-11-26-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+  "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+  "date": "2026-11-27",
+  "url": "https://www.tonymuzo.dev/blog/2026-11-27-unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
   "source_urls": [
-    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
   ],
-  "image_sha256": "1c40c87bb15c229775088bfec092bcda7b7ade0ffd4c696bfca27c69323c5fdb",
-  "blog_commit": "838f6f062771095cc76e2304d3cb7a9c6ea745d9",
-  "verified_at": "2026-11-26T20:02:16.885142+00:00"
+  "image_sha256": "2b2255b72f3587a72d10219675f94a00ed5380d83415a779702d81af5e3d59d6",
+  "blog_commit": "08283d901bf79f4db0e3777d3b8ef47893029290",
+  "verified_at": "2026-11-27T19:50:05.175542+00:00"
 }
