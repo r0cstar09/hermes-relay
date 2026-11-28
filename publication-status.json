@@ -1,11 +1,11 @@
 {
-  "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-  "date": "2026-11-27",
-  "url": "https://www.tonymuzo.dev/blog/2026-11-27-unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "date": "2026-11-28",
+  "url": "https://www.tonymuzo.dev/blog/2026-11-28-code-driven-ai-illustrations-are-more-useful-than-images-from-dedicated/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/"
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
   ],
-  "image_sha256": "2b2255b72f3587a72d10219675f94a00ed5380d83415a779702d81af5e3d59d6",
-  "blog_commit": "08283d901bf79f4db0e3777d3b8ef47893029290",
-  "verified_at": "2026-11-27T19:50:05.175542+00:00"
+  "image_sha256": "2b8da3816d3af05e130af4972d9123a43c5ede74bc7d7e4a05b3bcac71638d34",
+  "blog_commit": "32f1a1b385c3c71d034ed43d67a0eb98b327d54d",
+  "verified_at": "2026-11-28T18:43:29.641330+00:00"
 }
