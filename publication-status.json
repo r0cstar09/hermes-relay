@@ -1,11 +1,11 @@
 {
-  "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-  "date": "2026-11-28",
-  "url": "https://www.tonymuzo.dev/blog/2026-11-28-code-driven-ai-illustrations-are-more-useful-than-images-from-dedicated/",
+  "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+  "date": "2026-11-29",
+  "url": "https://www.tonymuzo.dev/blog/2026-11-29-new-balance-japan-suffers-breach-exposing-3-7-million-customer-records/",
   "source_urls": [
-    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
   ],
-  "image_sha256": "2b8da3816d3af05e130af4972d9123a43c5ede74bc7d7e4a05b3bcac71638d34",
-  "blog_commit": "32f1a1b385c3c71d034ed43d67a0eb98b327d54d",
-  "verified_at": "2026-11-28T18:43:29.641330+00:00"
+  "image_sha256": "7181084f63385b82dce6ac87076e34ca8f05828922651d8dd461a9d00941547f",
+  "blog_commit": "aa2bab82e77e7cf277db7840e1c5cc9e56d5a543",
+  "verified_at": "2026-11-29T19:02:28.263116+00:00"
 }
