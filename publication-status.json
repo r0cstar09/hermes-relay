@@ -1,11 +1,11 @@
 {
-  "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-  "date": "2026-11-29",
-  "url": "https://www.tonymuzo.dev/blog/2026-11-29-new-balance-japan-suffers-breach-exposing-3-7-million-customer-records/",
+  "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+  "date": "2026-12-02",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-02-docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
   ],
-  "image_sha256": "7181084f63385b82dce6ac87076e34ca8f05828922651d8dd461a9d00941547f",
-  "blog_commit": "aa2bab82e77e7cf277db7840e1c5cc9e56d5a543",
-  "verified_at": "2026-11-29T19:02:28.263116+00:00"
+  "image_sha256": "e0a1e61f9f045c00171e3d3fde9197a92a7d978cd0ef5f1960227027cd9c854e",
+  "blog_commit": "aae32069e69eb72abc1d368d846f5f8829eb9bd4",
+  "verified_at": "2026-12-02T08:32:12.944564+00:00"
 }
