@@ -1,11 +1,11 @@
 {
-  "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-  "date": "2026-12-02",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-02-docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+  "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+  "date": "2026-12-05",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-05-neural-override-the-evolution-of-a-python-rat-that-uses-ai-to-plan-its-o/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
   ],
-  "image_sha256": "e0a1e61f9f045c00171e3d3fde9197a92a7d978cd0ef5f1960227027cd9c854e",
-  "blog_commit": "aae32069e69eb72abc1d368d846f5f8829eb9bd4",
-  "verified_at": "2026-12-02T08:32:12.944564+00:00"
+  "image_sha256": "3235624d3f8859cae3b8f8b54a0b8e60445451513848fd35c73be8169a2ce0e4",
+  "blog_commit": "3801dc0e49716e307373a14c273c675f5f39ee95",
+  "verified_at": "2026-12-05T19:08:45.486156+00:00"
 }
