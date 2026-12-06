@@ -1,11 +1,11 @@
 {
-  "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-  "date": "2026-12-05",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-05-neural-override-the-evolution-of-a-python-rat-that-uses-ai-to-plan-its-o/",
+  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+  "date": "2026-12-06",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-06-datasette-agent-an-ai-assistant-for-analyzing-data-in-sqlite-datasette-a/",
   "source_urls": [
-    "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    "https://simonwillison.net/2026/Dec/5/datasette-agent/"
   ],
-  "image_sha256": "3235624d3f8859cae3b8f8b54a0b8e60445451513848fd35c73be8169a2ce0e4",
-  "blog_commit": "3801dc0e49716e307373a14c273c675f5f39ee95",
-  "verified_at": "2026-12-05T19:08:45.486156+00:00"
+  "image_sha256": "caa52daeb6d1d41c3d9f1ed602faf2a3512bddd017996137f63506f12036c58a",
+  "blog_commit": "cd7de15e2fed86495a2f108b87c81e07fecc7b57",
+  "verified_at": "2026-12-06T19:05:15.715079+00:00"
 }
