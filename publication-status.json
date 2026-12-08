@@ -1,11 +1,11 @@
 {
-  "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-  "date": "2026-12-06",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-06-datasette-agent-an-ai-assistant-for-analyzing-data-in-sqlite-datasette-a/",
+  "title": "ClickFix campaign targets crypto users with AI coding agent",
+  "date": "2026-12-08",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-08-clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
   "source_urls": [
-    "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
   ],
-  "image_sha256": "caa52daeb6d1d41c3d9f1ed602faf2a3512bddd017996137f63506f12036c58a",
-  "blog_commit": "cd7de15e2fed86495a2f108b87c81e07fecc7b57",
-  "verified_at": "2026-12-06T19:05:15.715079+00:00"
+  "image_sha256": "939a606fbbe45106e3adda4e16e1699163d09882e43a463365846a9df6151911",
+  "blog_commit": "4ff09f5504d1937759a3e34a598f2d567d1e656a",
+  "verified_at": "2026-12-08T22:15:33.208477+00:00"
 }
