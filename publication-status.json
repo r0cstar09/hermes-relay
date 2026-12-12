@@ -1,11 +1,11 @@
 {
-  "title": "ClickFix campaign targets crypto users with AI coding agent",
-  "date": "2026-12-08",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-08-clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+  "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+  "date": "2026-12-12",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-12-beyond-patching-protecting-your-business-against-ai-enabled-attacks-like/",
   "source_urls": [
-    "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
   ],
-  "image_sha256": "939a606fbbe45106e3adda4e16e1699163d09882e43a463365846a9df6151911",
-  "blog_commit": "4ff09f5504d1937759a3e34a598f2d567d1e656a",
-  "verified_at": "2026-12-08T22:15:33.208477+00:00"
+  "image_sha256": "fe6f8a1b1430291fd6589e8c0ddecd5d73c1c75b81a7675c43ae30e90797967d",
+  "blog_commit": "7bb020195c9461413b74801248d891be605896e0",
+  "verified_at": "2026-12-12T04:00:10.733564+00:00"
 }
