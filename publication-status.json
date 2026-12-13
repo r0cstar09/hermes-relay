@@ -1,11 +1,11 @@
 {
-  "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-  "date": "2026-12-12",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-12-beyond-patching-protecting-your-business-against-ai-enabled-attacks-like/",
+  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+  "date": "2026-12-13",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-13-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
   "source_urls": [
-    "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+    "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
   ],
-  "image_sha256": "fe6f8a1b1430291fd6589e8c0ddecd5d73c1c75b81a7675c43ae30e90797967d",
-  "blog_commit": "7bb020195c9461413b74801248d891be605896e0",
-  "verified_at": "2026-12-12T04:00:10.733564+00:00"
+  "image_sha256": "962f4662fee55c7e4b972f6471610fdf7c9df410856d36ef2836c8d490e3d31a",
+  "blog_commit": "59301937985dc3b5f0c59f18380f268c11af68cc",
+  "verified_at": "2026-12-13T02:35:55.340521+00:00"
 }
