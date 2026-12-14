@@ -1,11 +1,11 @@
 {
-  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-  "date": "2026-12-13",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-13-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+  "date": "2026-12-14",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-14-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
   ],
-  "image_sha256": "962f4662fee55c7e4b972f6471610fdf7c9df410856d36ef2836c8d490e3d31a",
-  "blog_commit": "59301937985dc3b5f0c59f18380f268c11af68cc",
-  "verified_at": "2026-12-13T02:35:55.340521+00:00"
+  "image_sha256": "fa96c19cea0083d4998ca255918c51210c8be8a208a930a53c48c14e1752f188",
+  "blog_commit": "b5c0bf2eef59d9f3166700f0dd8d880d4892e969",
+  "verified_at": "2026-12-14T02:23:28.500875+00:00"
 }
