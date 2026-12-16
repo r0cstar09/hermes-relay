@@ -1,11 +1,11 @@
 {
-  "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-  "date": "2026-12-14",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-14-gpt-6-3-astra-is-a-beast-at-video-creation-and-3d-modeling/",
+  "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+  "date": "2026-12-16",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-16-agentic-offensive-framework-used-in-software-supply-chain-attack-affecti/",
   "source_urls": [
-    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
   ],
-  "image_sha256": "fa96c19cea0083d4998ca255918c51210c8be8a208a930a53c48c14e1752f188",
-  "blog_commit": "b5c0bf2eef59d9f3166700f0dd8d880d4892e969",
-  "verified_at": "2026-12-14T02:23:28.500875+00:00"
+  "image_sha256": "4231507d6e4c14653d8f4a0bcb8669275772b5c45af774f3c26fe74d01df8e94",
+  "blog_commit": "ae236040785d50dcdcb6c20e3c6bc3587607e4c5",
+  "verified_at": "2026-12-16T04:58:47.815104+00:00"
 }
