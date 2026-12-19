@@ -1,11 +1,11 @@
 {
-  "title": "The Future of OAuth Threats",
-  "date": "2026-12-17",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-17-the-future-of-oauth-threats/",
+  "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+  "date": "2026-12-19",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-19-github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
   "source_urls": [
-    "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
+    "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
   ],
-  "image_sha256": "25c954a6b05989e0f1c4bcbc4818b2b6137b9a1502e9bdbf312576037e91953a",
-  "blog_commit": "f9ff045c93bc9c01449c8460ab11cc61d4b2466d",
-  "verified_at": "2026-12-17T17:06:41.997380+00:00"
+  "image_sha256": "62ca300fae7ee5b728a57b738a2b245b79e0f6fe36b7f773c9ba811740d3fdc5",
+  "blog_commit": "32620b4c97b1e797b17b59f074748a62c6dff0fb",
+  "verified_at": "2026-12-19T15:42:54.029924+00:00"
 }
