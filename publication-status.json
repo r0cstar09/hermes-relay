@@ -1,11 +1,11 @@
 {
-  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-  "date": "2026-12-20",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-20-hacker-sentenced-for-russian-backed-attacks-on-u-s-energy-sector/",
+  "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+  "date": "2026-12-21",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-21-critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/"
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
   ],
-  "image_sha256": "b1c44c2a90bf6d37914941bee4cd9e78f39afa24af723c3c1141e442dda4e300",
-  "blog_commit": "950080a65dca28422db9ea2e5f6ee2e14129727d",
-  "verified_at": "2026-12-20T15:59:41.725418+00:00"
+  "image_sha256": "ad093430610571e2e61cde457bd2b778c710b4a1d3600c0bfe1dd301960b95cf",
+  "blog_commit": "316d3ad311374f52af07353b48a8367b2477fd81",
+  "verified_at": "2026-12-21T20:06:11.915016+00:00"
 }
