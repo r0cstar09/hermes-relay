@@ -1,11 +1,11 @@
 {
-  "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-  "date": "2026-12-21",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-21-critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+  "title": "Quoting Artificial Analysis",
+  "date": "2026-12-22",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-22-quoting-artificial-analysis/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
   ],
-  "image_sha256": "ad093430610571e2e61cde457bd2b778c710b4a1d3600c0bfe1dd301960b95cf",
-  "blog_commit": "316d3ad311374f52af07353b48a8367b2477fd81",
-  "verified_at": "2026-12-21T20:06:11.915016+00:00"
+  "image_sha256": "88d56615da80789669dea50a25517c4bb445e758e4c2819635d4b94d7fe1d236",
+  "blog_commit": "0d96250274bca12794feb0017cf49b3cf15201c1",
+  "verified_at": "2026-12-22T17:53:00.086962+00:00"
 }
