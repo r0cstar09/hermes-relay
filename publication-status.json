@@ -1,11 +1,11 @@
 {
-  "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-  "date": "2026-12-24",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-24-papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+  "date": "2026-12-25",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-25-google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linu/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
   ],
-  "image_sha256": "79b5c5bae6e9c99dd2bfcd87b4de38f788bdcc2fc7ce27717cb6658f16efc50e",
-  "blog_commit": "28e8472175cfccae7a5f31123d936db29caab5f2",
-  "verified_at": "2026-12-24T17:36:36.961147+00:00"
+  "image_sha256": "51c3427b6e6c9e6cd5b92786e543e3968eb445d3aa2ad1f535ffa16bd390159f",
+  "blog_commit": "6c982883e4530382656b927c92f62bcbc747ab65",
+  "verified_at": "2026-12-25T17:31:49.522007+00:00"
 }
