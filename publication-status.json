@@ -1,11 +1,11 @@
 {
-  "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-  "date": "2026-12-25",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-25-google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linu/",
+  "title": "Quoting Sholto Douglas, Anthropic",
+  "date": "2026-12-26",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-26-quoting-sholto-douglas-anthropic/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
   ],
-  "image_sha256": "51c3427b6e6c9e6cd5b92786e543e3968eb445d3aa2ad1f535ffa16bd390159f",
-  "blog_commit": "6c982883e4530382656b927c92f62bcbc747ab65",
-  "verified_at": "2026-12-25T17:31:49.522007+00:00"
+  "image_sha256": "87054280c412e850d8010ac22afcd6f0746a7300dc6896bdd0a49c1badb7b70d",
+  "blog_commit": "8e8fa0481ce8b9d125d7235b6bba8b98495c2197",
+  "verified_at": "2026-12-26T16:48:42.267979+00:00"
 }
