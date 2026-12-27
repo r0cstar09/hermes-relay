@@ -1,11 +1,11 @@
 {
-  "title": "Quoting Sholto Douglas, Anthropic",
-  "date": "2026-12-26",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-26-quoting-sholto-douglas-anthropic/",
+  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+  "date": "2026-12-27",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-27-orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattac/",
   "source_urls": [
-    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
   ],
-  "image_sha256": "87054280c412e850d8010ac22afcd6f0746a7300dc6896bdd0a49c1badb7b70d",
-  "blog_commit": "8e8fa0481ce8b9d125d7235b6bba8b98495c2197",
-  "verified_at": "2026-12-26T16:48:42.267979+00:00"
+  "image_sha256": "78a6f40d8ebd8021fd40b5bb5913bab39a90916d68cd1df580e22e29b057a6a0",
+  "blog_commit": "c307cbb6081c8ac4ae23ce05bf8e378b5f5421e9",
+  "verified_at": "2026-12-27T17:18:15.828743+00:00"
 }
