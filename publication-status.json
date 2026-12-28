@@ -1,11 +1,11 @@
 {
-  "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-  "date": "2026-12-27",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-27-orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattac/",
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "date": "2026-12-28",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-28-mistral-ai-discloses-breach-asks-users-to-rotate-credentials/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
   ],
-  "image_sha256": "78a6f40d8ebd8021fd40b5bb5913bab39a90916d68cd1df580e22e29b057a6a0",
-  "blog_commit": "c307cbb6081c8ac4ae23ce05bf8e378b5f5421e9",
-  "verified_at": "2026-12-27T17:18:15.828743+00:00"
+  "image_sha256": "47adab7532657586559e4b84a63022b7501f392d5da1fd748296d3faa1359a1e",
+  "blog_commit": "5da15bf4bd63d4cd96843e89a5c47ca5b7a3c6ef",
+  "verified_at": "2026-12-28T21:24:09.266439+00:00"
 }
