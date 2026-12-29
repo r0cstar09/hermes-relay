@@ -1,11 +1,11 @@
 {
-  "title": "Mistral AI discloses breach, asks users to rotate credentials",
-  "date": "2026-12-28",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-28-mistral-ai-discloses-breach-asks-users-to-rotate-credentials/",
+  "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+  "date": "2026-12-29",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
   ],
-  "image_sha256": "47adab7532657586559e4b84a63022b7501f392d5da1fd748296d3faa1359a1e",
-  "blog_commit": "5da15bf4bd63d4cd96843e89a5c47ca5b7a3c6ef",
-  "verified_at": "2026-12-28T21:24:09.266439+00:00"
+  "image_sha256": "01b20cc67a0b601909c29ca75432b4dfcbe9924224705759b499881b249ac3e8",
+  "blog_commit": "5abe79adc82ee688d01444c37a5818328b969600",
+  "verified_at": "2026-12-29T18:32:57.326967+00:00"
 }
