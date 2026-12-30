@@ -1,11 +1,11 @@
 {
-  "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-  "date": "2026-12-29",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+  "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+  "date": "2026-12-30",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-30-clear-rules-creative-excuses-what-using-artex-teaches-us-about-guardrail/",
   "source_urls": [
-    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/"
   ],
-  "image_sha256": "01b20cc67a0b601909c29ca75432b4dfcbe9924224705759b499881b249ac3e8",
-  "blog_commit": "5abe79adc82ee688d01444c37a5818328b969600",
-  "verified_at": "2026-12-29T18:32:57.326967+00:00"
+  "image_sha256": "ab5954e73ed73473332d8f834a488cfe43db6b7bb7dd2ca6df8a8212f4c43dd5",
+  "blog_commit": "a77ad7c3fc0362655725dff8c5cc244ce94e2127",
+  "verified_at": "2026-12-30T23:19:31.015523+00:00"
 }
