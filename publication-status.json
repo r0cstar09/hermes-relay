@@ -1,11 +1,11 @@
 {
-  "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
-  "date": "2026-12-30",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-30-clear-rules-creative-excuses-what-using-artex-teaches-us-about-guardrail/",
+  "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+  "date": "2026-12-31",
+  "url": "https://www.tonymuzo.dev/blog/2026-12-31-smart-contracts-smarter-malware-unmasking-on-chain-command-and-control-c/",
   "source_urls": [
-    "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/"
+    "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
   ],
-  "image_sha256": "ab5954e73ed73473332d8f834a488cfe43db6b7bb7dd2ca6df8a8212f4c43dd5",
-  "blog_commit": "a77ad7c3fc0362655725dff8c5cc244ce94e2127",
-  "verified_at": "2026-12-30T23:19:31.015523+00:00"
+  "image_sha256": "4d1c6020172c98514e11b4a00a3b9dbf677e58b3a8dffde53204f08188ed3bfe",
+  "blog_commit": "a7541f583219f3e87f668b7f50fe6b1a6e10085e",
+  "verified_at": "2026-12-31T18:27:45.915559+00:00"
 }
