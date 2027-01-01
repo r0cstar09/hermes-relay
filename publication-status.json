@@ -1,11 +1,11 @@
 {
-  "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
-  "date": "2026-12-31",
-  "url": "https://www.tonymuzo.dev/blog/2026-12-31-smart-contracts-smarter-malware-unmasking-on-chain-command-and-control-c/",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "date": "2027-01-01",
+  "url": "https://www.tonymuzo.dev/blog/2027-01-01-agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-world/",
   "source_urls": [
-    "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+    "https://huggingface.co/blog/agentic-resource-discovery"
   ],
-  "image_sha256": "4d1c6020172c98514e11b4a00a3b9dbf677e58b3a8dffde53204f08188ed3bfe",
-  "blog_commit": "a7541f583219f3e87f668b7f50fe6b1a6e10085e",
-  "verified_at": "2026-12-31T18:27:45.915559+00:00"
+  "image_sha256": "d891dc3c673b992711fc9cfaebf93b54711c8ee03a7a2ed8d21682cf25566e0f",
+  "blog_commit": "fd24e5254b0e92b55b891cbbb16282da91241794",
+  "verified_at": "2027-01-01T18:46:19.729909+00:00"
 }
